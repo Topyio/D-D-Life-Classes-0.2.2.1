@@ -1,0 +1,17 @@
+{
+    "name": "Barbarian",
+    "description": "A human war-machine. Dealing heavy damage, and taking very little yourself, but much like a tank you're slower than most.",
+    "powers": [
+        "dnd_life:passive_buffs/barb/strength",
+        "dnd_life:passive_buffs/barb/tough",
+        "dnd_life:actives/barb/rage",
+        "dnd_life:actives/barb/danger_sense",
+        "dnd_life:actives/barb/brutal_swing",
+        "dnd_life:passive_debuffs/barb/tmm"
+    ],
+    "icon": {
+        "item": "minecraft:stone_axe"
+    },
+    "order": 1,
+    "impact": 1
+}

@@ -1,0 +1,18 @@
+{
+    "name": "Ranger",
+    "description": "A swift yet fearful fighter, able to disguise themselves in the bushes and trees while wielding the only infinity bow known",
+    "powers": [
+        "dnd_life:passive_buffs/rang/infinitize",
+        "dnd_life:passive_buffs/rang/perferred_terrain",
+        "dnd_life:passive_buffs/rang/pathfinder",
+        "dnd_life:actives/rang/animal_friendship",
+        "dnd_life:actives/rang/wiggly_toes",
+        "dnd_life:actives/rang/hunters_mark",
+        "dnd_life:passive_debuffs/rang/melee_debuff",
+        "dnd_life:passive_buffs/rang/startw_bow"
+    ],
+    "icon": {
+        "item": "minecraft:bow"
+    },
+    "impact": 1
+}

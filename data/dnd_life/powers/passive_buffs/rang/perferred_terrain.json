@@ -1,0 +1,96 @@
+{
+    "name": "Perferred Terrain",
+    "description": "You derive an energy from the trees. your movement speed and projectile damage are boosted when in wooded biomes.",
+    "badges": [
+        {
+            "type": "origins:sprite",
+            "sprite": "origins:textures/gui/community/silent/badge/math/expression_add.png"
+        }
+    ],
+    "type": "origins:multiple",
+    "key0": {
+        "condition": {
+            "type": "origins:biome",
+            "biomes": [
+                "minecraft:swamp",
+                "minecraft:crimson_forest",
+                "minecraft:warped_forest",
+                "minecraft:lush_caves",
+                "minecraft:grove",
+                "minecraft:cherry_grove",
+                "minecraft:wooded_badlands",
+                "minecraft:bamboo_jungle",
+                "minecraft:sparse_jungle",
+                "minecraft:jungle",
+                "minecraft:windswept_savanna",
+                "minecraft:windswept_forest",
+                "minecraft:savanna",
+                "minecraft:snowy_taiga",
+                "minecraft:taiga",
+                "minecraft:old_growth_spruce_taiga",
+                "minecraft:old_growth_pine_taiga",
+                "minecraft:pale_garden",
+                "minecraft:old_growth_birch_forest",
+                "minecraft:dark_forest",
+                "minecraft:birch_forest",
+                "minecraft:flower_forest",
+                "minecraft:forest",
+                "minecraft:mangrove_swamp"
+            ]
+        },
+        "type": "origins:conditioned_attribute",
+        "modifiers": [
+            {
+                "attribute": "minecraft:generic.movement_speed",
+                "operation": "multiply_total",
+                "value": 0.2
+            }
+        ],
+        "tick_rate": 20,
+        "update_health": true
+    },
+    "key1": {
+        "condition": {
+            "type": "origins:biome",
+            "biomes": [
+                "minecraft:swamp",
+                "minecraft:crimson_forest",
+                "minecraft:warped_forest",
+                "minecraft:lush_caves",
+                "minecraft:grove",
+                "minecraft:cherry_grove",
+                "minecraft:wooded_badlands",
+                "minecraft:bamboo_jungle",
+                "minecraft:sparse_jungle",
+                "minecraft:jungle",
+                "minecraft:windswept_savanna",
+                "minecraft:windswept_forest",
+                "minecraft:savanna",
+                "minecraft:snowy_taiga",
+                "minecraft:taiga",
+                "minecraft:old_growth_spruce_taiga",
+                "minecraft:old_growth_pine_taiga",
+                "minecraft:pale_garden",
+                "minecraft:old_growth_birch_forest",
+                "minecraft:dark_forest",
+                "minecraft:birch_forest",
+                "minecraft:flower_forest",
+                "minecraft:forest",
+                "minecraft:mangrove_swamp"
+            ]
+        },
+        "type": "origins:modify_projectile_damage",
+        "damage_condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:projectile"
+                }
+            ]
+        },
+        "modifier": {
+            "operation": "add_base_early",
+            "value": 3
+        }
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "origins": [
+        "dnd_life:human",
+        "dnd_life:barbarian",
+        "dnd_life:ranger",
+        "dnd_life:druid"
+    ],
+    "enabled": true,
+    "replace": true
+}

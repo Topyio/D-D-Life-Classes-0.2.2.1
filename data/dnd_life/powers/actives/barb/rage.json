@@ -1,0 +1,87 @@
+{
+    "name": "Rage",
+    "description": "Get mad and do more damage, get more armor, and move speed. Afterwards you crash, and get nausea, slowness, and weakness.\n5 min cooldown",
+    "badges": [
+        {
+            "type": "origins:sprite",
+            "sprite": "origins:textures/gui/community/silent/badge/math/number_1.png"
+        }
+    ],
+    "type": "origins:active_self",
+    "entity_action": {
+        "type": "origins:and",
+        "actions": [
+            {
+                "type": "origins:play_sound",
+                "sound": "item.goat_horn.sound.2",
+                "volume": 1.5625,
+                "pitch": 1
+            },
+            {
+                "type": "origins:apply_effect",
+                "effect": {
+                    "effect": "minecraft:strength",
+                    "duration": 600,
+                    "amplifier": 1,
+                    "show_particles": true,
+                    "show_icon": true
+                },
+                "effects": [
+                    {
+                        "effect": "minecraft:speed",
+                        "duration": 600,
+                        "amplifier": 1,
+                        "show_particles": true,
+                        "show_icon": true
+                    },
+                    {
+                        "effect": "minecraft:resistance",
+                        "duration": 600,
+                        "amplifier": 3,
+                        "show_particles": true,
+                        "show_icon": true
+                    }
+                ]
+            },
+            {
+                "type": "origins:delay",
+                "action": {
+                    "type": "origins:apply_effect",
+                    "effect": {
+                        "effect": "minecraft:nausea",
+                        "duration": 225,
+                        "amplifier": 0,
+                        "show_particles": true,
+                        "show_icon": true
+                    },
+                    "effects": [
+                        {
+                            "effect": "minecraft:weakness",
+                            "duration": 300,
+                            "amplifier": 2,
+                            "show_particles": true,
+                            "show_icon": true
+                        },
+                        {
+                            "effect": "minecraft:slowness",
+                            "duration": 300,
+                            "amplifier": 3,
+                            "show_particles": true,
+                            "show_icon": true
+                        }
+                    ]
+                },
+                "ticks": 600
+            }
+        ]
+    },
+    "cooldown": 6000,
+    "hud_render": {
+        "should_render": true,
+        "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_02.png",
+        "bar_index": 1
+    },
+    "key": {
+        "key": "key.origins.primary_active"
+    }
+}

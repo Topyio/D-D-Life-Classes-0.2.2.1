@@ -1,0 +1,34 @@
+{
+    "name": "Pathfinder",
+    "description": "You aren't sure how exactly this works, but you have an affluence for finding treasure. any generated chest you open, will have better loot than your friends.",
+    "badges": [
+        {
+            "type": "origins:sprite",
+            "sprite": "origins:textures/gui/community/silent/badge/math/expression_add.png"
+        }
+    ],
+    "condition": {
+        "type": "origins:constant",
+        "value": true
+    },
+    "type": "origins:conditioned_attribute",
+    "modifier": {
+        "attribute": "attributes:player.bonus_loot_count_rolls",
+        "operation": "addition",
+        "value": 25
+    },
+    "modifiers": [
+        {
+            "attribute": "attributes:player.bonus_rare_loot_rolls",
+            "operation": "addition",
+            "value": 25
+        },
+        {
+            "attribute": "minecraft:generic.luck",
+            "operation": "addition",
+            "value": 25
+        }
+    ],
+    "tick_rate": 20,
+    "update_health": false
+}

@@ -1,0 +1,29 @@
+{
+    "name": "Tough Skin",
+    "description": "Your tough, battle-hardened, skin is as strong as iron armor.",
+    "badges": [
+        {
+            "type": "origins:sprite",
+            "sprite": "origins:textures/gui/community/silent/badge/math/expression_add.png"
+        }
+    ],
+    "type": "origins:multiple",
+    "key0": {
+        "type": "origins:attribute",
+        "modifier": {
+            "attribute": "minecraft:generic.armor",
+            "operation": "addition",
+            "value": 15,
+            "name": "Tough Skin"
+        },
+        "modifiers": [
+            {
+                "attribute": "minecraft:generic.max_health",
+                "operation": "addition",
+                "value": 10,
+                "name": "Tough Skin"
+            }
+        ],
+        "update_health": true
+    }
+}

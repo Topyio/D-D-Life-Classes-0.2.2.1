@@ -1,0 +1,49 @@
+{
+    "name": "Wiggly Toes",
+    "description": "Wiggle your toes so fast that you gain super speed, and night vision (somehow).\n-5 minute cooldown\n-Unlocked after 2 deaths",
+    "badges": [
+        {
+            "type": "origins:sprite",
+            "sprite": "origins:textures/gui/community/silent/badge/math/number_2.png"
+        }
+    ],
+    "type": "origins:multiple",
+    "speedeffect": {
+        "condition": {
+            "type": "origins:scoreboard",
+            "objective": "deaths",
+            "comparison": ">=",
+            "compare_to": 2
+        },
+        "type": "origins:active_self",
+        "entity_action": {
+            "type": "origins:apply_effect",
+            "effect": {
+                "effect": "minecraft:speed",
+                "duration": 900,
+                "amplifier": 2,
+                "is_ambient": true,
+                "show_particles": false,
+                "show_icon": true
+            },
+            "effects": [
+                {
+                    "effect": "minecraft:night_vision",
+                    "duration": 900,
+                    "amplifier": 1,
+                    "is_ambient": true,
+                    "show_particles": false,
+                    "show_icon": true
+                }
+            ]
+        },
+        "cooldown": 12000,
+        "hud_render": {
+            "should_render": true,
+            "bar_index": 1
+        },
+        "key": {
+            "key": "key.origins.secondary_active"
+        }
+    }
+}

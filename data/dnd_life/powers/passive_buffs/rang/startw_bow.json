@@ -1,0 +1,9 @@
+{
+    "name": "startw_bow",
+    "hidden": true,
+    "type": "origins:starting_equipment",
+    "stack": {
+        "item": "minecraft:bow",
+        "amount": 1
+    }
+}

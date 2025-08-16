@@ -1,0 +1,64 @@
+{
+    "name": "Friendly Face",
+    "description": "You have a calming aura that makes all neutral mobs always like you.",
+    "badges": [
+        {
+            "type": "origins:sprite",
+            "sprite": "origins:textures/gui/community/silent/badge/math/expression_add.png"
+        }
+    ],
+    "type": "apugli:mobs_ignore",
+    "mob_condition": {
+        "type": "origins:or",
+        "conditions": [
+            {
+                "type": "origins:entity_type"
+            },
+            {
+                "type": "origins:entity_type"
+            },
+            {
+                "type": "origins:entity_type"
+            },
+            {
+                "type": "origins:entity_type"
+            },
+            {
+                "type": "origins:entity_type"
+            },
+            {
+                "type": "origins:entity_type"
+            },
+            {
+                "type": "origins:entity_type"
+            },
+            {
+                "type": "origins:entity_type"
+            },
+            {
+                "type": "origins:entity_type"
+            },
+            {
+                "type": "origins:entity_type"
+            },
+            {
+                "type": "origins:entity_type"
+            },
+            {
+                "type": "origins:entity_type"
+            },
+            {
+                "type": "origins:entity_type"
+            },
+            {
+                "type": "origins:entity_type"
+            },
+            {
+                "type": "origins:entity_type"
+            },
+            {
+                "type": "origins:entity_type"
+            }
+        ]
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "name": "Infinitize",
+    "description": "Instantly enchant your held bow with infinity on any bows you use.",
+    "badges": [
+        {
+            "type": "origins:sprite",
+            "sprite": "origins:textures/gui/community/silent/badge/math/expression_add.png"
+        }
+    ],
+    "type": "origins:multiple",
+    "key0": {
+        "type": "origins:active_self",
+        "entity_action": {
+            "type": "origins:modify_inventory",
+            "inventory_type": "inventory",
+            "item_action": {
+                "type": "origins:modify",
+                "modifier": "dnd_life:give_infinity"
+            },
+            "item_condition": {
+                "type": "origins:and",
+                "conditions": [
+                    {
+                        "type": "origins:enchantable"
+                    },
+                    {
+                        "type": "origins:or",
+                        "conditions": [
+                            {
+                                "type": "origins:ingredient",
+                                "ingredient": {
+                                    "item": "minecraft:bow"
+                                }
+                            },
+                            {
+                                "type": "origins:ingredient",
+                                "ingredient": {
+                                    "item": "minecraft:crossbow"
+                                }
+                            }
+                        ]
+                    }
+                ]
+            },
+            "slots": [
+                "weapon.mainhand"
+            ],
+            "process_mode": "items",
+            "limit": 0
+        },
+        "hud_render": {
+            "should_render": false
+        },
+        "key": {
+            "key": "key.use"
+        }
+    }
+}
